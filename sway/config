@@ -127,9 +127,10 @@ bindsym $mod+Shift+5 move container to workspace number 5
 
 exec env XCURSOR_SIZE=12 noctalia
 
-#LAUNCHER NOCTALIA
+# LAUNCHER NOCTALIA + LAUNCHER WALLPAPER
 
 bindsym Alt+space exec noctalia msg panel-toggle launcher
+bindsym $mod+w exec noctalia msg panel-toggle wallpaper
 
 # AUDIO - VOLUME CONTROL
 
