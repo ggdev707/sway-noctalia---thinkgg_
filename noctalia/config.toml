@@ -1,0 +1,16 @@
+# =========================================
+# THINKGG — NOCTALIA CONFIGURATION
+# =========================================
+
+[shell]
+lang = "en-US"
+time_format = "{:%H:%M}"
+date_format = "%d/%m/%Y"
+
+# TELEMETRY
+
+telemetry_enabled = false
+
+[widget.session]
+custom_image = "~/Pictures/arch-linux-svgrepo-com.svg"
+custom_image_colorize = false

@@ -1,0 +1,56 @@
+# ThinkGG
+
+Minimal Arch Linux desktop configuration built around Sway and Noctalia.
+
+## Components
+
+- Arch Linux
+- Sway
+- Noctalia
+- Kitty
+- Dolphin
+- Brave
+- grim
+- slurp
+- swayidle
+- swaylock
+- brightnessctl
+- WirePlumber
+
+## Features
+
+- Minimal monochrome appearance
+- Keyboard navigation using Vim-style bindings
+- Three-finger workspace gestures
+- Noctalia shell and launcher
+- Pixel borders and minimal gaps
+- Automatic screen locking and display power management
+
+## Repository Structure
+
+    thinkgg-dotfiles/
+    ├── sway/
+    │   └── config
+    ├── noctalia/
+    │   ├── config.toml
+    │   └── assets/
+    │       └── archlinux.svg
+    ├── README.md
+    └── .gitignore
+
+## Installation
+
+Back up your existing configurations before installing.
+
+    mkdir -p ~/.config/sway
+    mkdir -p ~/.config/noctalia/assets
+
+    cp sway/config ~/.config/sway/config
+    cp noctalia/config.toml ~/.config/noctalia/config.toml
+    cp noctalia/assets/archlinux.svg ~/.config/noctalia/assets/
+
+## Notes
+
+Some paths are specific to the original machine and may need adjustment.
+
+These dotfiles are tailored to a ThinkPad E480 running Arch Linux.
