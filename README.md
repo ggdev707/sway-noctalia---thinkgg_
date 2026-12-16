@@ -1,6 +1,7 @@
 # Minimal Arch Linux desktop configuration built around Sway and Noctalia.
 
-<img width="1366" height="768" alt="ThinkGG desktop screenshot" src="https://github.com/user-attachments/assets/c38e8f7b-9f94-4a3d-91d9-19dae8f07f70" />
+<img width="1366" height="768" alt="screenshot-2026-12-15_22-19-47" src="https://github.com/user-attachments/assets/7071ed14-295d-4fc3-b1b7-52fbc96146cd" />
+
 
 ## Features
 
