@@ -1,7 +1,6 @@
 # Minimal Arch Linux desktop configuration built around Sway and Noctalia.
 
-<img width="1366" height="768" alt="screenshot-2026-12-15_22-19-47" src="https://github.com/user-attachments/assets/7071ed14-295d-4fc3-b1b7-52fbc96146cd" />
-
+<img width="1366" height="768" alt="screenshot-2026-12-15_22-20-52" src="https://github.com/user-attachments/assets/e38018a2-ac4b-49b3-b7d3-08355111fb46" />
 
 ## Features
 
