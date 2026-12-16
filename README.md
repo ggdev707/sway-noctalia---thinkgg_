@@ -2,22 +2,6 @@
 
 <img width="1366" height="768" alt="ThinkGG desktop screenshot" src="https://github.com/user-attachments/assets/c38e8f7b-9f94-4a3d-91d9-19dae8f07f70" />
 
-## Components
-
-- Arch Linux
-- Sway
-- Noctalia
-- Kitty
-- Neovim
-- Dolphin
-- Brave
-- grim
-- slurp
-- swayidle
-- swaylock
-- brightnessctl
-- WirePlumber
-
 ## Features
 
 - Minimal monochrome appearance
