@@ -1,0 +1,62 @@
+{
+  "logo": {
+    "type": "small",
+    "color": {
+      "1": "white",
+      "2": "white"
+    },
+    "padding": {
+      "top": 1,
+      "left": 4,
+      "bottom": 4
+    }
+  },
+  "display": {
+    "separator": " "
+  },
+  "modules": [
+    "break",
+    {
+      "type": "os",
+      "key": " ",
+      "format": "Arch (Btw)",
+      "keyColor": "white"
+    },
+    {
+      "type": "shell",
+      "format": "zsh",
+      "key": ">_",
+      "keyColor": "white"
+    },
+    {
+      "type": "terminal",
+      "key": " ",
+      "format": "Kitty Terminal",
+      "keyColor": "white"
+    },
+    {
+      "type": "wm",
+      "format": "Sway (Wayland)",
+      "key": " ",
+      "keyColor": "white"
+    },
+    {
+      "type": "cpu",
+      "key": "󰍛 ",
+      "format": "",
+      "keyColor": "white"
+    },
+    {
+      "type": "memory",
+      "key": "🎟 ",
+      "format": "{},{}",
+      "keyColor": "white"
+    },
+    {
+      "type": "uptime",
+      "key": " ",
+      "keyColor": "white"
+    },
+    "break"
+  ]
+}
