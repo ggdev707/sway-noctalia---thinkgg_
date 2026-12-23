@@ -1,78 +1,59 @@
-# Minimal Arch Linux desktop configuration built around Sway and Noctalia.
+# ThinkGG DOTFILES
 
-<img width="1366" height="768" alt="screenshot-2026-12-15_22-20-52" src="https://github.com/user-attachments/assets/e38018a2-ac4b-49b3-b7d3-08355111fb46" />
+Minimal Arch Linux dotfiles built around Sway, Noctalia and a lightweight development environment.
+
 
 ## Features
 
-- Minimal monochrome appearance
-- OLED-friendly dark aesthetic
-- Keyboard navigation using Vim-style bindings
-- Three-finger workspace gestures
-- Noctalia shell and launcher
-- Pixel borders and minimal gaps
-- Transparent Neovim background
-- Automatic screen locking and display power management
-- Project-oriented Neovim workflow
+- Minimal monochrome interface.
+- OLED-friendly dark appearance.
+- Vim-style keyboard navigation.
+- Three-finger workspace gestures.
+- Custom Zsh prompt and command completion.
+- Lightweight Neovim environment with lazy.nvim.
+- Automatic screen locking and display power management.
 
-## Neovim
+## Structure
 
-Configured as a lightweight development environment using lazy.nvim.
-
-### Plugins
-
-- **lazy.nvim** — plugin manager
-- **Neo-tree** — file explorer with monochrome icons
-- **Bufferline** — open file tabs
-
-### Features
-
-- Transparent editor background
-- File explorer positioned on the left
-- Project-root-aware file navigation
-- Minimal monochrome folder icons
-- Buffer tabs with subtle separators
-- Lazy-loaded plugins
-
-### Keybindings
-
-| Shortcut | Action |
-|---|---|
-| `Space + E` | Toggle file explorer |
-| `Tab` | Next buffer |
-| `Shift + Tab` | Previous buffer |
-| `Space + X` | Close current buffer |
-
-## Repository Structure
-
-    thinkgg-dotfiles/
-    ├── README.md
-    ├── .gitignore
-    ├── sway/
-    │   └── config
-    ├── noctalia/
-    │   ├── config.toml
-    │   └── assets/
-    │       └── archlinux.svg
-    └── nvim/
-        └── init.lua
+```text
+thinkgg-dotfiles/
+├── sway/
+│   └── config
+├── noctalia/
+│   ├── config.toml
+│   └── assets/
+│       └── archlinux.svg
+├── kitty/
+│   └── kitty.conf
+├── zsh/
+│   └── .zshrc
+├── fastfetch/
+│   └── config.jsonc
+├── nvim/
+│   └── init.lua
+├── .gitignore
+└── README.md
+```
 
 ## Installation
 
-Back up your existing configurations before installing.
+```bash
+git clone git@github.com:ggdev707/sway-noctalia---thinkgg_.git
+cd sway-noctalia---thinkgg_
+```
 
-    mkdir -p ~/.config/sway
-    mkdir -p ~/.config/noctalia/assets
-    mkdir -p ~/.config/nvim
+Create symbolic links for the configurations you want to use:
 
-    cp sway/config ~/.config/sway/config
-    cp noctalia/config.toml ~/.config/noctalia/config.toml
-    cp noctalia/assets/archlinux.svg ~/.config/noctalia/assets/
-    cp nvim/init.lua ~/.config/nvim/init.lua
+```bash
+mkdir -p ~/.config/{kitty,fastfetch}
 
-Neovim plugins are managed through lazy.nvim.
+ln -sfn "$PWD/kitty/kitty.conf" ~/.config/kitty/kitty.conf
+ln -sfn "$PWD/zsh/.zshrc" ~/.zshrc
+ln -sfn "$PWD/fastfetch/config.jsonc" ~/.config/fastfetch/config.jsonc
+```
+
+Other configurations can be linked to their respective locations under `~/.config`.
 
 ## Notes
 
-Some paths are specific to the original machine and may need adjustment.
-
-These dotfiles are tailored to a ThinkPad E480 running Arch Linux.
+These configurations are tailored to a ThinkPad E480 running Arch Linux. Hardware-specific settings may require adjustments on other machines.
