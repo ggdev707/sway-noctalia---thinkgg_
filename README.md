@@ -53,7 +53,3 @@ ln -sfn "$PWD/fastfetch/config.jsonc" ~/.config/fastfetch/config.jsonc
 ```
 
 Other configurations can be linked to their respective locations under `~/.config`.
-
-## Notes
-
-These configurations are tailored to a ThinkPad E480 running Arch Linux. Hardware-specific settings may require adjustments on other machines.
